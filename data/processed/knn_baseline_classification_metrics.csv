@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Balanced Accuracy
+KNN Baseline,0.8058,0.6607480593844064,0.6016297603432239

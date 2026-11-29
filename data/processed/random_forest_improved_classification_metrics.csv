@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Balanced Accuracy
+Random Forest Improved,0.8612,0.7655044841967189,0.7165356758684384

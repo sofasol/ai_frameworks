@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Balanced Accuracy
+Custom RF Diagnostic,0.785,0.5417904698308177,0.508238763002688

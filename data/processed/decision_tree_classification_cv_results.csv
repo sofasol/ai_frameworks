@@ -1,0 +1,19 @@
+params,Mean Train F1,Mean CV F1,CV F1 Std,Rank
+"{'class_weight': None, 'max_depth': 20, 'min_samples_leaf': 1}",0.9695050958710637,0.6420038805363201,0.018552797068865434,1
+"{'class_weight': None, 'max_depth': None, 'min_samples_leaf': 1}",1.0,0.6400701914767372,0.019659319929826027,2
+"{'class_weight': 'balanced', 'max_depth': None, 'min_samples_leaf': 1}",1.0,0.6315547475117074,0.020614921745477376,3
+"{'class_weight': None, 'max_depth': 20, 'min_samples_leaf': 5}",0.8207863500640115,0.6270768789113578,0.026637683990420404,4
+"{'class_weight': None, 'max_depth': None, 'min_samples_leaf': 5}",0.8252447189809606,0.6251330497281716,0.02518579252307986,5
+"{'class_weight': 'balanced', 'max_depth': 20, 'min_samples_leaf': 1}",0.8848973822291079,0.6087622065018686,0.01592627786366625,6
+"{'class_weight': 'balanced', 'max_depth': None, 'min_samples_leaf': 5}",0.7878988221841156,0.5890035175353848,0.012017986639338181,7
+"{'class_weight': None, 'max_depth': 10, 'min_samples_leaf': 1}",0.7379313188206708,0.5831906858853163,0.03202456515361706,8
+"{'class_weight': None, 'max_depth': 10, 'min_samples_leaf': 5}",0.6984189779862864,0.5765494715610208,0.03334325226879672,9
+"{'class_weight': None, 'max_depth': None, 'min_samples_leaf': 20}",0.6637066507770992,0.5709743575263785,0.0033819739465938826,10
+"{'class_weight': 'balanced', 'max_depth': 20, 'min_samples_leaf': 5}",0.7454402561058208,0.5709605544373199,0.009521100516856977,11
+"{'class_weight': None, 'max_depth': 20, 'min_samples_leaf': 20}",0.6635974125988708,0.5709591064194864,0.002098830997696112,12
+"{'class_weight': None, 'max_depth': 10, 'min_samples_leaf': 20}",0.6222862601881735,0.5530694287661873,0.008203601554886593,13
+"{'class_weight': 'balanced', 'max_depth': 10, 'min_samples_leaf': 1}",0.6585385445331092,0.5397579122504728,0.014003628857475445,14
+"{'class_weight': 'balanced', 'max_depth': 10, 'min_samples_leaf': 5}",0.6151363088456278,0.5214328004188538,0.010571565805151806,15
+"{'class_weight': 'balanced', 'max_depth': None, 'min_samples_leaf': 20}",0.5956106173503194,0.5196070807890694,0.004202942980748249,16
+"{'class_weight': 'balanced', 'max_depth': 20, 'min_samples_leaf': 20}",0.5890197262451768,0.5171181337379637,0.002875028881766004,17
+"{'class_weight': 'balanced', 'max_depth': 10, 'min_samples_leaf': 20}",0.5509055506998527,0.49529568455430645,0.008526046727531992,18

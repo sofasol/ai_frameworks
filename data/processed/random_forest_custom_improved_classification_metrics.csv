@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Balanced Accuracy
+Random Forest Custom Improved — H4: max_features=0.5,0.8542,0.7402742295900259,0.6916938651237731

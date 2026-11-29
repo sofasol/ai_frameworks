@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Balanced Accuracy
+Random Forest Baseline,0.8458,0.7232172115800868,0.6750132959418507

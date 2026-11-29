@@ -1,0 +1,3 @@
+Model,Train Macro F1,Accuracy,Macro F1,Balanced Accuracy
+Decision Tree Baseline,1.0,0.7778,0.664433220175981,0.6518997769020053
+Decision Tree Improved,0.9649349267192028,0.7814,0.6665009746646298,0.6446329108614987

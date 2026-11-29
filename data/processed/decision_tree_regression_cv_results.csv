@@ -1,0 +1,19 @@
+params,Mean Train MAE,Mean CV MAE,CV MAE Std,rank_test_score
+"{'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 1}",-0.0,86.04957648907232,1.3600212343066553,1
+"{'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 5}",43.44833452859452,86.17598555547617,1.1254668784147344,2
+"{'criterion': 'absolute_error', 'max_depth': None, 'min_samples_leaf': 5}",42.81898849818628,88.16938977533572,1.5958060604383137,3
+"{'criterion': 'absolute_error', 'max_depth': None, 'min_samples_leaf': 1}",-0.0,88.40541694787447,0.9690723694062676,4
+"{'criterion': 'squared_error', 'max_depth': 20, 'min_samples_leaf': 1}",55.79120938013554,89.14882129720895,0.5359210174450418,5
+"{'criterion': 'squared_error', 'max_depth': 20, 'min_samples_leaf': 5}",68.20084371313891,89.47142862191906,0.6595969921921162,6
+"{'criterion': 'absolute_error', 'max_depth': 20, 'min_samples_leaf': 1}",56.855448118616344,90.80432822043265,0.9726621274512119,7
+"{'criterion': 'absolute_error', 'max_depth': 20, 'min_samples_leaf': 5}",69.46090947721422,91.04444445869517,1.1672811641866598,8
+"{'criterion': 'absolute_error', 'max_depth': None, 'min_samples_leaf': 20}",75.9718397602208,94.19031050022657,1.359796788331207,9
+"{'criterion': 'squared_error', 'max_depth': None, 'min_samples_leaf': 20}",78.79744788511245,94.73995109962583,1.739029608949536,10
+"{'criterion': 'squared_error', 'max_depth': 20, 'min_samples_leaf': 20}",83.78065789041165,95.9575774026871,1.548229558721901,11
+"{'criterion': 'absolute_error', 'max_depth': 20, 'min_samples_leaf': 20}",84.8852792566252,97.12408145344308,1.5962920799997378,12
+"{'criterion': 'absolute_error', 'max_depth': 10, 'min_samples_leaf': 5}",108.13872206899669,115.05285183910621,0.9015280908531532,13
+"{'criterion': 'absolute_error', 'max_depth': 10, 'min_samples_leaf': 1}",106.2540195048299,115.37033411980765,0.9039408623428006,14
+"{'criterion': 'squared_error', 'max_depth': 10, 'min_samples_leaf': 5}",109.5207452439343,116.11529924735122,2.04971390001136,15
+"{'criterion': 'squared_error', 'max_depth': 10, 'min_samples_leaf': 1}",107.5065615216814,116.27502494973972,2.13129462294959,16
+"{'criterion': 'absolute_error', 'max_depth': 10, 'min_samples_leaf': 20}",111.89437199369313,116.77808576567871,0.8508258470148663,17
+"{'criterion': 'squared_error', 'max_depth': 10, 'min_samples_leaf': 20}",113.42062756202655,117.92049172566546,1.4407525870357953,18

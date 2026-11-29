@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Balanced Accuracy,CV Macro F1,Best Parameters
+Improved Logistic Regression,0.729,0.5144854197993758,0.4981687424043176,0.5218352510141987,"{'model__C': 10, 'model__class_weight': None}"

@@ -1,0 +1,2 @@
+Model,Accuracy,Macro F1,Balanced Accuracy
+Logistic Regression Baseline,0.6828,0.3531641281871734,0.35235386399401175
